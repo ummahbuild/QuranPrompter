@@ -1,0 +1,9 @@
+Part,Category,Manufacturer,MPN,Description,Qty,Unit Cost 1,Unit Cost 100,Unit Cost 1k,Unit Cost 10k,Supplier,Alternate,Lifecycle,Lead Time,Notes
+Projection engine,Optics,TBD,TBD,Text-optimized projector module,1,,,,,TBD,Evaluate 640x360+ candidates,Research,,Largest cost/risk
+MCU module,Compute,Espressif candidate,ESP32-S3 class,Main controller,1,,,,,Multiple,ESP32-P4/STM32/etc,Research,,Benchmark required
+Content storage,Storage,TBD,TBD,16GB nonvolatile media,1,,,,,Multiple,microSD/eMMC/NAND,Research,,
+Speaker,Audio,TBD,TBD,40-45mm ~3W driver,1,,,,,Multiple,,Research,,
+Amplifier,Audio,TBD,TBD,I2S Class-D ~3W,1,,,,,Multiple,,Research,,
+Battery,Power,TBD,TBD,4000-5000mAh LiPo Core,1,,,,,Certified supplier,,Research,,
+USB-C/power,Power,TBD,TBD,Charging/data/protection,1,,,,,Multiple,,Research,,
+Rotary encoder,Controls,TBD,TBD,Detented encoder + press,1,,,,,Multiple,,Research,,

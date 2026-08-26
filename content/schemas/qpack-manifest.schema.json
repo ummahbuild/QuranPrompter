@@ -1,0 +1,127 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "QuranPrompter Content Pack Manifest",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "id",
+    "type",
+    "name",
+    "version",
+    "source",
+    "license",
+    "integrity",
+    "review"
+  ],
+  "properties": {
+    "schema_version": {
+      "type": "string"
+    },
+    "id": {
+      "type": "string",
+      "pattern": "^[a-z0-9._-]+$"
+    },
+    "type": {
+      "enum": [
+        "quran_text",
+        "translation",
+        "transliteration",
+        "recitation",
+        "timings",
+        "guidance",
+        "font"
+      ]
+    },
+    "name": {
+      "type": "string"
+    },
+    "language": {
+      "type": "string"
+    },
+    "version": {
+      "type": "string"
+    },
+    "source": {
+      "type": "object",
+      "required": [
+        "publisher"
+      ],
+      "properties": {
+        "publisher": {
+          "type": "string"
+        },
+        "url": {
+          "type": "string"
+        },
+        "retrieved": {
+          "type": "string"
+        }
+      }
+    },
+    "license": {
+      "type": "object",
+      "required": [
+        "identifier",
+        "redistribution_allowed"
+      ],
+      "properties": {
+        "identifier": {
+          "type": "string"
+        },
+        "redistribution_allowed": {
+          "type": "boolean"
+        },
+        "attribution": {
+          "type": "string"
+        }
+      }
+    },
+    "integrity": {
+      "type": "object",
+      "required": [
+        "sha256"
+      ],
+      "properties": {
+        "sha256": {
+          "type": "string"
+        }
+      }
+    },
+    "review": {
+      "type": "object",
+      "required": [
+        "verification_status"
+      ],
+      "properties": {
+        "verification_status": {
+          "enum": [
+            "unreviewed",
+            "source_verified",
+            "content_verified",
+            "release_approved"
+          ]
+        },
+        "reviewer": {
+          "type": "string"
+        },
+        "reviewed_at": {
+          "type": "string"
+        }
+      }
+    },
+    "audio": {
+      "type": "object",
+      "properties": {
+        "codec": {
+          "type": "string"
+        },
+        "bitrate_kbps": {
+          "type": "number"
+        },
+        "duration_seconds": {
+          "type": "number"
+        }
+      }
+    }
+  }
+}

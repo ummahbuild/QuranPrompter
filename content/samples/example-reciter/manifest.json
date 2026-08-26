@@ -1,0 +1,29 @@
+{
+  "schema_version": "0.1",
+  "id": "example-reciter-pack",
+  "type": "recitation",
+  "name": "Example Reciter (NOT REDISTRIBUTABLE SAMPLE)",
+  "language": "ar",
+  "version": "0.0.1",
+  "source": {
+    "publisher": "Replace with source",
+    "url": "https://example.invalid",
+    "retrieved": "2026-08-26"
+  },
+  "license": {
+    "identifier": "UNRESOLVED",
+    "redistribution_allowed": false,
+    "attribution": "Placeholder only"
+  },
+  "integrity": {
+    "sha256": "REPLACE_AFTER_BUILD"
+  },
+  "review": {
+    "verification_status": "unreviewed"
+  },
+  "audio": {
+    "codec": "opus",
+    "bitrate_kbps": 48,
+    "duration_seconds": 0
+  }
+}
